@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Student Productivity Assistant</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="landing">
+<aside>
+  <a class="brand" href="#home">Study Assistant</a>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#summary">Lecture summarizer</a>
+    <a href="#mcq">MCQ generator</a>
+    <a href="#planner">Study planner</a>
+    <a href="#outline">Assignment outline</a>
+  </nav>
+  <p id="mode">Demo Mode: simulated results, not AI. No API key needed.</p>
+</aside>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <h1>AI Student Productivity Assistant</h1>
+      <p>Turn lecture notes into summaries and quizzes, plan your week, and start assignments with a clear structure.</p>
+      <a class="button" href="#dashboard">Open dashboard</a>
+    </div>
+    <div class="paper" aria-hidden="true">
+      <p><b>Lecture 4: Operating systems</b></p>
+      <p>A <mark>process</mark> is a program in execution.</p>
+      <p><mark>Scheduling</mark> decides which process runs next.</p>
+      <p>Quiz me on this tonight.</p>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <h2>What do you need to do today?</h2>
+    <div class="list">
+      <a href="#summary"><b>Understand a lecture</b><span>Summary, key concepts and definitions</span></a>
+      <a href="#mcq"><b>Test yourself</b><span>10 questions with explanations</span></a>
+      <a href="#planner"><b>Plan your week</b><span>A timetable built around deadlines</span></a>
+      <a href="#outline"><b>Start an assignment</b><span>Headings, subheadings and conclusion</span></a>
+    </div>
+  </section>
+
+  <section id="summary">
+    <h2>Lecture summarizer</h2>
+    <form data-feature="summary">
+      <label>Lecture notes<textarea name="notes" rows="10" maxlength="20000"></textarea></label>
+      <button>Summarize notes</button> <button type="button" class="plain sample">Use sample notes</button>
+    </form>
+    <div class="output" aria-live="polite"></div>
+  </section>
+
+  <section id="mcq">
+    <h2>MCQ generator</h2>
+    <form data-feature="mcq">
+      <label>Lecture notes<textarea name="notes" rows="10" maxlength="20000"></textarea></label>
+      <button>Generate questions</button> <button type="button" class="plain sample">Use sample notes</button>
+    </form>
+    <div class="output" aria-live="polite"></div>
+  </section>
+
+  <section id="planner">
+    <h2>Study planner</h2>
+    <form data-feature="planner">
+      <label>Total study hours this week<input name="hours" type="number" min="1" max="80" step="0.5" value="14"></label>
+      <div id="subjects"></div>
+      <button type="button" class="plain" id="add">Add subject</button> <button>Create timetable</button>
+    </form>
+    <div class="output" aria-live="polite"></div>
+  </section>
+
+  <section id="outline">
+    <h2>Assignment outline</h2>
+    <form data-feature="outline">
+      <label>Assignment topic<input name="topic" maxlength="300" placeholder="e.g. The impact of social media on student learning"></label>
+      <button>Generate outline</button>
+    </form>
+    <div class="output" aria-live="polite"></div>
+  </section>
+</main>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

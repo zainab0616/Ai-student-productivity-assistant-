@@ -1,0 +1,13 @@
+{
+  "name": "ai-student-productivity-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lecture summaries, MCQs, study plans and assignment outlines",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
